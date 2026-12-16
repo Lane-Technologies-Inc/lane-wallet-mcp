@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.getonlane/lane-wallet",
+  "title": "Lane Wallet",
+  "description": "Let your agent buy from online stores with your card. You approve each purchase first.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.getonlane.com/agents/wallet",
+  "repository": {
+    "url": "https://github.com/Lane-Technologies-Inc/lane-wallet-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/Lane-Technologies-Inc/lane-wallet-mcp/main/icon.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.getonlane.com/mcp"
+    }
+  ]
+}

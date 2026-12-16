@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lane-wallet": {
+      "type": "http",
+      "url": "https://mcp.getonlane.com/mcp"
+    }
+  }
+}
