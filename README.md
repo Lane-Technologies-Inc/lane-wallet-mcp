@@ -14,11 +14,32 @@ This repository holds the connection details for the hosted server. The server r
 
 **Claude Code**
 
+Install the plugin:
+
+```text
+/plugin marketplace add Lane-Technologies-Inc/lane-wallet-mcp
+/plugin install lane-wallet@getonlane
+```
+
+Or connect the server alone:
+
 ```bash
 claude mcp add --transport http lane-wallet https://mcp.getonlane.com/mcp
 ```
 
-Run `/mcp` in Claude Code, pick `lane-wallet` and choose Authenticate.
+Either way, run `/mcp` in Claude Code, pick the Lane server and choose Authenticate. You need only one of the two. If you already added the server with `claude mcp add`, Claude Code keeps that connection and skips the plugin's copy, so you won't get two.
+
+**Purchase hint (Claude Code plugin, off by default)**
+
+The plugin has one option, "Purchase hint". When it's on, a small script checks each message you send for shopping words, such as "buy me", "order more coffee pods" or "book a table for 4". On a match, it adds one note for Claude: the message looks like a purchase, and Lane's `get_account` tool is the place to start if you want to shop, book, reorder or pay. Claude still decides what to do. Coding messages such as "git checkout main" or "fix the shopping cart reducer" don't match.
+
+It's off unless you turn it on. To turn it on, open `/plugin`, pick `lane-wallet` and set Purchase hint to on, or install with:
+
+```bash
+claude plugin install lane-wallet@getonlane --config purchase_gate=true
+```
+
+The script runs on your computer. It reads only the text of each message, writes nothing and sends nothing anywhere. It needs `sh`, `sed` and `grep`, so on Windows it runs only under Git Bash or WSL.
 
 **Claude Desktop and claude.ai**
 
