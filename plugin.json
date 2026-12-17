@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "lane-wallet",
+  "version": "1.0.0",
+  "displayName": "Lane Wallet",
+  "description": "Let your agent buy from online stores with your card. You approve each purchase first.",
+  "author": {
+    "name": "Lane Technologies, Inc.",
+    "email": "help@getonlane.com",
+    "url": "https://www.getonlane.com"
+  },
+  "homepage": "https://www.getonlane.com/agents/wallet",
+  "repository": "https://github.com/Lane-Technologies-Inc/lane-wallet-mcp",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://www.getonlane.com/privacy",
+  "termsOfServiceUrl": "https://www.getonlane.com/terms-and-conditions",
+  "keywords": ["payments", "wallet", "checkout", "mcp"]
+}

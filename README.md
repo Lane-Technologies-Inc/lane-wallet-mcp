@@ -26,9 +26,26 @@ Open Customize > Connectors > Add custom connector. Name it "Lane Wallet" and en
 
 **Other MCP clients**
 
-Add a remote Streamable HTTP server with the URL above. [mcp.json](mcp.json) has the entry in the common format. Lane accepts sign-in only from clients it recognizes, so some clients cannot connect yet.
+Add a remote Streamable HTTP server with the URL above. This is the entry in the common format:
+
+```json
+{
+  "mcpServers": {
+    "lane-wallet": {
+      "type": "http",
+      "url": "https://mcp.getonlane.com/mcp"
+    }
+  }
+}
+```
+
+Lane accepts sign-in only from clients it recognizes, so some clients cannot connect yet.
 
 To check the connection, ask your agent "Which Lane Wallet am I connected to?"
+
+**Agent Plugins**
+
+This repository is an [Agent Plugin](https://agent-plugins.org/specification). [plugin.json](plugin.json) names the plugin, and [mcp.json](mcp.json) declares the Lane Wallet MCP server.
 
 ## How a purchase works
 
