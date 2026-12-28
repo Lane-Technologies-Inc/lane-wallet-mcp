@@ -1,0 +1,27 @@
+{
+  "name": "lane-wallet",
+  "version": "1.0.0",
+  "description": "Connects Claude Code to Lane Wallet so your agent can buy from online stores with a card you saved in Lane. Includes an optional purchase hint, off by default.",
+  "author": {
+    "name": "Lane",
+    "url": "https://www.getonlane.com"
+  },
+  "homepage": "https://www.getonlane.com/agents/wallet",
+  "repository": "https://github.com/Lane-Technologies-Inc/lane-wallet-mcp",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://www.getonlane.com/privacy",
+  "mcpServers": "./mcp.json",
+  "userConfig": {
+    "purchase_gate": {
+      "type": "boolean",
+      "title": "Purchase hint",
+      "description": "Checks each message on this computer for shopping words and, on a match, adds a note pointing Claude to Lane. Sends nothing anywhere.",
+      "default": false
+    }
+  },
+  "network": {
+    "hosts": [
+      "mcp.getonlane.com"
+    ]
+  }
+}

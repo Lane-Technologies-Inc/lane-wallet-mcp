@@ -1,0 +1,16 @@
+{
+  "description": "Purchase hint. Off unless the purchase_gate option is on.",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/purchase-gate.sh\" || true",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}
